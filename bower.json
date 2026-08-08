@@ -1,4 +1,7 @@
 {
   "name": "jquery.ajax.fake",
-  "version": "0.5.2"
+  "version": "0.5.2",
+  "devDependencies": {
+    "jasmine": "*"
+  }
 }
